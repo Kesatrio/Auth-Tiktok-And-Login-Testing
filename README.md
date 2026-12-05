@@ -1,4 +1,4 @@
-# Implementasi Fitur Autentikasi & Registrasi User (mirip TikTok)
+# Implementasi Fitur Autentikasi & Registrasi User (TikTok)
 
 Implementasi untuk UAS RPL - Desain dan Testing Fitur Autentikasi dan
 Registrasi User. Kode ini **mock/dummy** hasil rancangan sendiri
